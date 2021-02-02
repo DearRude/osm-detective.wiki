@@ -5,7 +5,7 @@ git clone https://github.com/DearRude/osm-detective
 cd osm-detective
 make install
 ```
-Then generate a configuration file and edit it as you wish:
+Then generate a [configuration](../Configuration) file and edit it as you wish:
 ```sh
 cp conf.toml.sample conf.toml
 vim conf.toml
@@ -19,7 +19,7 @@ make run
 OSM Detective is fully dockerized in one image. You won't need more than one container if 
 you want to run it as stand-alone software. Docker images can be found both on [Dockerhub](https://hub.docker.com/r/dearrude/osm-detective) and [GHCR](https://github.com/users/DearRude/packages/container/package/osm-detective) (Github Container Registry). 
 
-First, generate a configuration file as `conf.toml`.
+First, generate a [configuration](../Configuration) file as `conf.toml`.
 
 Now you're ready to make a docker container and mount `conf.toml` as volume.
 ```sh
