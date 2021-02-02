@@ -5,7 +5,7 @@ git clone https://github.com/DearRude/osm-detective
 cd osm-detective
 make install
 ```
-Then generate a [configuration](../Configuration) file and edit it as you wish:
+Then generate a [configuration](/dearrude/osm-detective/wiki/Configuration) file and edit it as you wish:
 ```sh
 cp conf.toml.sample conf.toml
 vim conf.toml
