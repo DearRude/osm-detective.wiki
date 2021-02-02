@@ -22,19 +22,19 @@ OSM Detectives gives importance grade to each changeset. The higher their import
 #### Editor
 - Changesets whose editor is not specified
   - grade: 3
-- Changesets whose editors is not considered common (specified in [conf file](../Configuration))
+- Changesets whose editors is not considered common (specified in [conf file](/dearrude/osm-detective/wiki/Configuration))
   - grade: 3
 
 #### Comment
 - Changesets with no comment
   - grade: 1.5
-- Changesets whose comment contains suspicious words (specified in [conf file](../Configuration))
+- Changesets whose comment contains suspicious words (specified in [conf file](/dearrude/osm-detective/wiki/Configuration))
   - grade: 3
 
 #### Soruce
 - Changesets with no source
   - grade: 0.75
-- Changesets whose source contains suspicious words (specified in [conf file](../Configuration))
+- Changesets whose source contains suspicious words (specified in [conf file](/dearrude/osm-detective/wiki/Configuration))
   - grade: 3
 
 #### Review
@@ -65,11 +65,11 @@ OSM Detectives gives importance grade to each changeset. The higher their import
   - grade: 1
 
 #### Specified Importance
-- Changesets containing a change in important ids (specified in [conf file](../Configuration))
+- Changesets containing a change in important ids (specified in [conf file](/dearrude/osm-detective/wiki/Configuration))
   - grade: 5
-- Changesets containing a change in important names (specified in [conf file](../Configuration))
+- Changesets containing a change in important names (specified in [conf file](/dearrude/osm-detective/wiki/Configuration))
   - grade: 5
-- Changesets containing a change in important tags (specified in [conf file](../Configuration))
+- Changesets containing a change in important tags (specified in [conf file](/dearrude/osm-detective/wiki/Configuration))
   - grade: 5
 
 #### Versioned entities
