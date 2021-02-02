@@ -1,6 +1,6 @@
 Welcome to the osm-detective wiki!
 
 Here are some pages:
-- [Installation](../Installation)
-- [Configuration](../Configuration)
-- [Importance Grade](../Importance-Grade)
+- [Installation](/dearrude/osm-detective/wiki/Installation)
+- [Configuration](/dearrude/osm-detective/wiki/Configuration)
+- [Importance Grade](/dearrude/osm-detective/wiki/Importance-Grade)
