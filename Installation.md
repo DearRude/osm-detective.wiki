@@ -25,7 +25,7 @@ Now you're ready to make a docker container and mount `conf.toml` as volume.
 ```sh
 docker run \
   --name osm-detective \
-  -v conf.toml:/usr/osm-detective/conf.toml \
+  -v ./conf.toml:/usr/osm-detective/conf.toml \
   dearrude/osm-detective:latest
 ```
 
@@ -37,5 +37,5 @@ services:
   osm-detective:
     image: dearrude/osm-detective:latest
     volumes:
-      - conf.toml:/usr/osm-detective/conf.toml
+      - ./conf.toml:/usr/osm-detective/conf.toml
 ```
