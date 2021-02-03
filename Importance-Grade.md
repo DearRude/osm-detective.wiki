@@ -31,7 +31,7 @@ OSM Detectives gives importance grade to each changeset. The higher their import
 - Changesets whose comment contains suspicious words (specified in [conf file](/dearrude/osm-detective/wiki/Configuration))
   - grade: 3
 
-#### Soruce
+#### Source
 - Changesets with no source
   - grade: 0.75
 - Changesets whose source contains suspicious words (specified in [conf file](/dearrude/osm-detective/wiki/Configuration))
