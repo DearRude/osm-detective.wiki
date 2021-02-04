@@ -12,7 +12,7 @@ called `conf.toml` which should be at the root of the project filesystem. A samp
 ### [app]
 - `fetch_intervals`: Intervals (in **minutes**) which new data about changesets will be fetched
 - `border`: Area (country/state) whose changesets will be fetched. Currently, only `iran` and `afghanistan` is supported
-- `language`: Language to which the data report will be parsed to. Currently, only `en` and `fa` is supported
+- `language`: Language to which the data report will be parsed to. Currently, only `en`, `de` and `fa` is supported
 
 ### [validator]
 - `common_editors`: A list of common editors. Any editor otherwise will raise the [importance grade](/dearrude/osm-detective/wiki/Importance-Grade) of the changeset
