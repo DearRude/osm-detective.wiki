@@ -11,7 +11,8 @@ called `conf.toml` which should be at the root of the project filesystem. A samp
 
 ### [app]
 - `fetch_intervals`: Intervals (in **minutes**) which new data about changesets will be fetched
-- `border`: Area (country/state) whose changesets will be fetched. Currently, only `iran` and `afghanistan` is supported
+- `prometheus_port`: Prometheus port to be exposed
+- `border`: Area (country/state) whose changesets will be fetched. Here's a [list](https://github.com/DearRude/osm-detective/tree/master/assets/borders) of regions.
 - `language`: Language to which the data report will be parsed to. Currently, only `en`, `de` and `fa` is supported
 
 ### [validator]
